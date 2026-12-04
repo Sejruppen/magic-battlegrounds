@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Battlegrounds - Red Duel</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="game">
+    <header class="bar enemy">
+      <span class="who">🧙 AI Duelist</span>
+      <span class="life">❤ <b id="enemy-life">20</b></span>
+      <div class="mana">
+        <div class="mana-track"><div id="enemy-mana-fill" class="mana-fill"></div></div>
+        <span id="enemy-mana-text">3 / 3</span>
+      </div>
+    </header>
+
+    <div class="stage">
+      <canvas id="arena" tabindex="0" aria-label="Duel arena"></canvas>
+      <div id="overlay" class="overlay">
+        <div class="panel">
+          <h1 id="overlay-title">Battlegrounds: Red Duel</h1>
+          <div id="overlay-text">
+            <p>A real-time duel of goblins and fire. Bring the opponent from 20 life to 0.</p>
+            <ul>
+              <li><b>Move</b>: WASD or the arrow keys. Stay on your half (the left side). Standing on the enemy half hurts you.</li>
+              <li><b>Melee</b>: Space or J deals 1 damage to an enemy creature next to you. You can't hit creatures that are already fighting.</li>
+              <li><b>Cast</b>: press 1-6 or click a spell. For targeted spells, click a target, or press the key again to target automatically.</li>
+              <li><b>Mana</b>: pick up red crystals for +1 max mana (up to 12). Creatures that die drop shards that refill your mana.</li>
+              <li>Creatures march toward the enemy and fight what they meet. After a fight, the survivor returns to its spawn point without healing.</li>
+              <li><b>P</b> pauses the game.</li>
+            </ul>
+          </div>
+          <button id="start-button" type="button">Start duel</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="bar player">
+      <span class="who">🧙 You</span>
+      <span class="life">❤ <b id="player-life">20</b></span>
+      <div class="mana">
+        <div class="mana-track"><div id="player-mana-fill" class="mana-fill"></div></div>
+        <span id="player-mana-text">3 / 3</span>
+      </div>
+    </footer>
+    <nav id="spellbar" class="spellbar" aria-label="Spellbook"></nav>
+
+    <p class="disclaimer">
+      This is an unofficial fan tribute to <i>Magic: The Gathering – Battlegrounds</i> (2003).
+      It is not affiliated with Wizards of the Coast or Atari.
+    </p>
+  </main>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

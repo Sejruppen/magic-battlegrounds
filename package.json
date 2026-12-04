@@ -1,0 +1,10 @@
+{
+  "name": "magic-battlegrounds",
+  "private": true,
+  "type": "module",
+  "description": "Small browser tribute to Magic: The Gathering - Battlegrounds",
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes http-server -c-1 -p 8080 ."
+  }
+}

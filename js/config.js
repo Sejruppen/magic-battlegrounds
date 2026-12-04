@@ -1,0 +1,40 @@
+export const CONFIG = {
+  width: 960,
+  height: 540,
+  tickRate: 60,
+
+  startLife: 20,
+  startMana: 3,
+  startMaxMana: 3,
+  maxManaCap: 12,
+  manaRegenBase: 0.25,
+  manaRegenPerMax: 0.03,
+
+  firstCrystalDelay: 4,
+  crystalInterval: 10,
+  maxCrystalsPerHalf: 2,
+  shardMana: 2,
+  shardLifetime: 12,
+  pickupRadius: 12,
+
+  duelistRadius: 18,
+  duelistStartX: 110,
+  duelistSpeed: 150,
+  duelistAttackDamage: 1,
+  duelistAttackCooldown: 0.6,
+  duelistAttackRange: 48,
+  trespassDamage: 1,
+  trespassInterval: 1.5,
+
+  creatureRadius: 14,
+  creatureSpawnX: 50,
+  creatureSpeed: 55,
+  hasteSpeed: 115,
+  reachPadding: 4,
+  attackWindup: 0.8,
+  fightFirstHit: 0.4,
+  fightInterval: 1.0,
+
+  castTimeBase: 0.3,
+  castTimePerMana: 0.15,
+};
